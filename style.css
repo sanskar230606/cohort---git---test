@@ -15,7 +15,7 @@ h1{
     font-family: 'new';
     font-size: 100px;
     padding: 150px 280px;
-    color: aqua;
+    color: rgb(148, 190, 190);
     background-color: rgb(160, 105, 105);
 }
 button{
